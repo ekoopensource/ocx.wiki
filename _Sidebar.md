@@ -4,7 +4,7 @@
 
 * [Home](https://github.com/ekoopensource/ocx/wiki)
 * [Grids](./docs/Chapter-1a:-Understanding-Grids.md)
-  * [Grid Components](../Chapter-1b:-Grid-Components.md)
+  * [Grid Components](./Chapter-1b:-Grid-Components.md)
   * [Setting Up A Grid](https://github.com/ekoopensource/ocx/wiki/Chapter-1c:-Setting-Up-Grids)
   * [Operating A Grid](https://github.com/ekoopensource/ocx/wiki/Chapter-1d:-Operating-Grids)
 * [Nodes](https://github.com/ekoopensource/ocx/wiki/Chapter-2a:-Understanding-Nodes)
