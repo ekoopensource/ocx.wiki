@@ -17,7 +17,7 @@ Because of this, its specially suited for **civic** implementations such as _ope
 ![Civic Tech Implementation](https://ocx.s3-eu-west-1.amazonaws.com/public/images/architecture/grid_implementation_civic.jpeg)
 
 ## Next
-* Read about [Understanding Grids](https://github.com/ekoopensource/ocx/wiki/Chapter-1a:-Understanding-Grids.md)
+* Read about [Understanding Grids](https://github.com/ekoopensource/ocx/wiki/Chapter-1a:-Understanding-Grids)
 
 
 
